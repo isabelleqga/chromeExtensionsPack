@@ -25,7 +25,7 @@ Since these extensions aren't published on the Chrome Web Store, installation is
 
 ### 💬 Minimalist WhatsApp
 Lets you hide dozens of WhatsApp Web elements, organized into tabs in the extension popup:
-- **Navbar** — Calls, Status, Channels, Communities, Divider, Meta AI, Footer icons. Shortcut "Entire header" locks and force-hides everything in this tab.
+- **Navbar** — Calls, Status, Channels, Communities, Divider, Meta AI, Muse, Footer icons. Shortcut "Entire header" locks and force-hides everything in this tab.
 - **Chatlist** — Drawer title, New chat button, Search bar, Filters, Locked chats, Encryption info, Intro panel.
 - **Chats** — Message details, Last message.
 
