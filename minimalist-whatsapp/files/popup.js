@@ -1,4 +1,4 @@
-const NAVBAR_PREFERENCES = ['header', 'calls', 'status', 'channels', 'communities', 'divider', 'meta-ai', 'footer'];
+const NAVBAR_PREFERENCES = ['header', 'calls', 'status', 'channels', 'communities', 'divider', 'meta-ai', 'muse', 'footer'];
 const CHATLIST_PREFERENCES = ['drawer-title', 'new-chat', 'search', 'filters', 'locked-chats', 'encryption-info', 'intro-panel'];
 const CHATS_PREFERENCES = ['message-details', 'last-message'];
 const PREFERENCES = [...NAVBAR_PREFERENCES, ...CHATLIST_PREFERENCES, ...CHATS_PREFERENCES];
@@ -16,6 +16,7 @@ const translations = {
     communities: 'Communities',
     divider: 'Divider',
     metaAi: 'Meta AI',
+    muse: 'Muse',
     footer: 'Footer icons',
     search: 'Search bar',
     newChat: 'New chat button',
@@ -39,6 +40,7 @@ const translations = {
     communities: 'Comunidades',
     divider: 'Divisor',
     metaAi: 'Meta AI',
+    muse: 'Muse',
     footer: 'Rodapé',
     search: 'Barra de busca',
     newChat: 'Botão nova conversa',

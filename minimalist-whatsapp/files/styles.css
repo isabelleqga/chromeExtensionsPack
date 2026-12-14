@@ -36,6 +36,13 @@ body.hide-meta-ai button[aria-label="Meta AI"] {
     display: none !important;
 }
 
+/* Ocultar Muse (navbar) */
+/* O botão fica em div > span > div > button, então oculta o wrapper externo para não sobrar espaço vazio */
+body.hide-muse div:has(> span > div > button[aria-label="Muse"]),
+body.hide-muse button[aria-label="Muse"] {
+    display: none !important;
+}
+
 /* Ocultar Divisor (hr) */
 body.hide-divider div[data-testid="navbar-primary-section"] hr,
 body.hide-divider div[data-testid="navbar-primary-section"] div:has(> hr:only-child) {
@@ -50,7 +57,10 @@ body.hide-footer [data-testid="navbar-footer-section"] {
 /* Ocultar Filtros */
 body.hide-filters [aria-label="chat-list-filters"],
 body.hide-filters [data-testid="filter-button"],
-body.hide-filters div:has(> [aria-label="chat-list-filters"]:only-child) {
+body.hide-filters div:has(> [aria-label="chat-list-filters"]:only-child),
+/* Botão "Mais filtros"/"Mais listas" (seta ao lado dos filtros) */
+body.hide-filters span:has(> button#additional-filters),
+body.hide-filters button#additional-filters {
     display: none !important;
 }
 

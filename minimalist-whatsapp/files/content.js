@@ -1,6 +1,6 @@
 // Lista de chaves que representam as classes CSS e os IDs no popup
 const preferences = [
-    'header', 'calls', 'status', 'channels', 'communities', 'divider', 'meta-ai', 'footer',
+    'header', 'calls', 'status', 'channels', 'communities', 'divider', 'meta-ai', 'muse', 'footer',
     'drawer-title', 'new-chat', 'search', 'filters', 'encryption-info', 'intro-panel', 'locked-chats',
     'message-details', 'last-message',
 ];

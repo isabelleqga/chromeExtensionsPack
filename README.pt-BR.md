@@ -25,7 +25,7 @@ Como as extensões não estão publicadas na Chrome Web Store, a instalação é
 
 ### 💬 WhatsApp Minimalista
 Permite ocultar dezenas de elementos do WhatsApp Web, organizados em abas no popup da extensão:
-- **Navbar** — Chamadas, Status, Canais, Comunidades, Divisor, Meta AI, Rodapé. Atalho "Cabeçalho inteiro" trava e força a ocultação de tudo dessa aba.
+- **Navbar** — Chamadas, Status, Canais, Comunidades, Divisor, Meta AI, Muse, Rodapé. Atalho "Cabeçalho inteiro" trava e força a ocultação de tudo dessa aba.
 - **Lista de conversas** — Título, Botão nova conversa, Barra de busca, Filtros, Conversas trancadas, Aviso de criptografia, Painel inicial.
 - **Conversas** — Detalhes da mensagem, Última mensagem.
 
