@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
   "name": "YouTube No Noise",
-  "version": "1.5",
+  "version": "1.6",
   "description": "Hides the comments section, lets you hide sidebar items and community posts and topic discovery, and tags Watch Later videos with how long they have been waiting.",
   "permissions": [
     "storage"

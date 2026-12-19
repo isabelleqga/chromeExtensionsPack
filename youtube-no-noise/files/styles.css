@@ -16,6 +16,30 @@ body.hide-sidebar ytd-guide-entry-renderer:has(> a#endpoint[href="/playlist?list
     display: block !important;
 }
 
+/* Layout novo da barra lateral: "Você", "Inscrições" e "Mais" viraram seções recolhíveis
+   (ytd-guide-collapsible-section-entry-renderer), com o item principal num #header e uma setinha ao lado.
+   Esconde as setinhas (o que elas recolhem já está oculto) e o cabeçalho "Você", que não está na lista acima. */
+body.hide-sidebar ytd-guide-collapsible-section-entry-renderer #expander-collapser-button,
+body.hide-sidebar ytd-guide-collapsible-section-entry-renderer > #header:not(:has(a#endpoint[href="/feed/subscriptions"])) {
+    display: none !important;
+}
+
+/* A seção "Mais" (Premium, Music, Kids, Jogos...) some por inteiro */
+body.hide-sidebar ytd-guide-collapsible-section-entry-renderer:not(:has(a#endpoint[href="/feed/subscriptions"], a#endpoint[href="/feed/history"])) {
+    display: none !important;
+}
+
+/* Sem a setinha não dá para expandir a seção "Você" de novo: mantém Histórico, Playlists
+   e Assistir mais tarde sempre visíveis, mesmo que a seção tenha sido recolhida antes */
+body.hide-sidebar ytd-guide-collapsible-section-entry-renderer:has(a#endpoint[href="/feed/history"]) #section-items-wrapper,
+body.hide-sidebar ytd-guide-collapsible-section-entry-renderer:has(a#endpoint[href="/feed/history"]) #section-items {
+    display: block !important;
+    height: auto !important;
+    max-height: none !important;
+    visibility: visible !important;
+    overflow: visible !important;
+}
+
 /* Ocultar o rodapé da barra lateral (links institucionais e copyright) */
 body.hide-sidebar #footer.style-scope.ytd-guide-renderer {
     display: none !important;
